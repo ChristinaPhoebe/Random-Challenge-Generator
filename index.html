@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Random Challenge Generator</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <h1>Challenge Generator</h1>
+        
+        <div class="control-panel">
+            <label for="difficulty">Select Difficulty:</label>
+            <select id="difficulty">
+                <option value="easy">Easy</option>
+                <option value="medium" selected>Medium</option>
+                <option value="hard">Hard</option>
+            </select>
+        </div>
+
+        <div class="challenge-display">
+            <p id="challenge-text">Click the button to generate a challenge!</p>
+        </div>
+
+        <button id="generate-btn" class="btn-generate">Generate Challenge</button>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
